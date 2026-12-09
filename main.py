@@ -14,7 +14,7 @@ from ui import HUD
 
 TILE = 48
 SCREEN_W, SCREEN_H = 1024, 768
-FPS = 60
+FPS = 240
 DAY_LENGTH = 60  # seconds for a full day-night cycle
 
 
